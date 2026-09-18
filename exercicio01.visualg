@@ -1,0 +1,22 @@
+algoritmo "Primeiro Programa"
+
+var
+  senha, R, T: inteiro
+inicio
+  senha <- (220)
+  R <- (0)
+  T <- (1)
+
+  enquanto (R <> senha) e (T <= 3) faca
+    escreva("Senha: ")
+    leia(R)
+    escreval(R)
+    T <- (T + 1)
+  fimenquanto
+
+  se (R = senha) entao
+    escreva("Senha correta")
+  senao
+    escreva("Senha incorreta")
+  fimse
+fimalgoritmo
