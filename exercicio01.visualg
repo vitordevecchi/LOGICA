@@ -15,8 +15,11 @@ inicio
   fimenquanto
 
   se (R = senha) entao
-    escreva("Senha correta")
+    escreval("Senha correta")
+    escreva("Acesso liberado")
   senao
-    escreva("Senha incorreta")
+    escreval("Senha incorreta")
+    escreva("Acesso negado")
   fimse
+
 fimalgoritmo
