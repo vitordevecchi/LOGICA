@@ -1,0 +1,27 @@
+algoritmo "Primeiro Programa"
+
+var
+  N, Q, S: inteiro
+  M: real
+inicio
+  // quantos números + soma de todos + média de todos (parar em 0)
+  N <- (1)
+  Q <- (0)
+  S <- (0)
+  
+  enquanto (N <> 0) faca
+    escreva("Número: ")
+    leia(N)
+    escreval(N)
+    se (N <> 0) entao
+      Q <- (Q + 1) // quantidade
+      S <- (S + N) // soma
+    fimse
+  fimenquanto
+
+  M <- (S/Q) // Média
+
+  escreval("Quantidade: ", Q)
+  escreval("Soma: ", S)
+  escreva("Média: ", M)
+fimalgoritmo
