@@ -1,0 +1,23 @@
+algoritmo "Operacoes Basicas"
+
+var
+  n1, n2: real
+  soma, subtracao, multiplicacao: real
+
+inicio
+
+  escreva("Digite o primeiro número: ")
+  leia(n1)
+
+  escreva("Digite o segundo número: ")
+  leia(n2)
+
+  soma <- (n1 + n2)
+  subtracao <- (n1 - n2)
+  multiplicacao <- (n1 * n2)
+
+  escreval("Soma: ", soma)
+  escreval("Subtração: ", subtracao)
+  escreval("Multiplicação: ", multiplicacao)
+
+fimalgoritmo

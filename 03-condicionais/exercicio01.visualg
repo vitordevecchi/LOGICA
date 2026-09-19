@@ -1,0 +1,21 @@
+algoritmo "Positivo Negativo Zero"
+
+var
+  numero: real
+inicio
+
+  escreva("Digite um número: ")
+  leia(numero)
+  escreval(numero)
+
+  se (numero > 0) entao
+    escreval("O número é positivo.")
+  senao
+    se (numero < 0) entao
+      escreval("O número é negativo.")
+    senao
+      escreval("O número é igual a zero.")
+    fimse
+  fimse
+
+fimalgoritmo

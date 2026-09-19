@@ -1,0 +1,23 @@
+algoritmo "Dados de uma Pessoa"
+
+var
+  nome: caractere
+  idade: inteiro
+  peso: real
+
+inicio
+
+  escreva("Nome: ")
+  leia(nome)
+
+  escreva("Idade: ")
+  leia(idade)
+
+  escreva("Peso: ")
+  leia(peso)
+
+  escreval("Nome: ", nome)
+  escreval("Idade: ", idade)
+  escreval("Peso: ", peso, " kg")
+
+fimalgoritmo

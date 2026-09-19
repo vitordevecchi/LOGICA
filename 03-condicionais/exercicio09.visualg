@@ -1,0 +1,32 @@
+algoritmo "Saque Bancario"
+
+var
+  saldo, saque, novosaldo: real
+inicio
+
+  escreva("Digite o saldo: R$")
+  leia(saldo)
+  escreval(saldo)
+
+  escreva("Digite o valor do saque: R$")
+  leia(saque)
+  escreval(saque)
+
+  se (saque <= 0) entao
+    escreval("Valor de saque inválido.")
+  senao
+    se (saque > saldo) entao
+      escreval("Saldo insuficiente.")
+    senao
+      novosaldo <- (saldo - saque)
+
+      escreval("Saque realizado no valor de R$", saque)
+      escreval("Novo saldo: R$", novosaldo)
+
+      se (novosaldo < 50) entao
+        escreval("Atenção: saldo baixo.")
+      fimse
+    fimse
+  fimse
+
+fimalgoritmo

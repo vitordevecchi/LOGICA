@@ -1,0 +1,27 @@
+algoritmo "Produto"
+
+var
+  produto: caractere
+  preco: real
+  quantidade: inteiro
+  total: real
+
+inicio
+
+  escreva("Produto: ")
+  leia(produto)
+
+  escreva("Preço: R$")
+  leia(preco)
+
+  escreva("Quantidade: ")
+  leia(quantidade)
+
+  total <- (preco * quantidade)
+
+  escreval("Produto: ", produto)
+  escreval("Preço: R$", preco)
+  escreval("Quantidade: ", quantidade)
+  escreval("Valor total: R$", total)
+
+fimalgoritmo

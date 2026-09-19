@@ -1,0 +1,53 @@
+algoritmo "Menu Restaurante"
+
+var
+  opcao, quantidade: inteiro
+  preco, total: real
+inicio
+
+  escreval("===== MENU =====")
+  escreval("1 - Hambúrguer - R$20")
+  escreval("2 - Hot Dog    - R$15")
+  escreval("3 - Pizza      - R$30")
+  escreval("4 - Batatas    - R$12")
+
+  escreva("Escolha uma opção: ")
+  leia(opcao)
+  escreval(opcao)
+
+  escolha opcao
+    caso 1
+      preco <- (20)
+      escreval("Hambúrguer selecionado.")
+
+    caso 2
+      preco <- (15)
+      escreval("Hot Dog selecionado.")
+
+    caso 3
+      preco <- (30)
+      escreval("Pizza selecionada.")
+
+    caso 4
+      preco <- (12)
+      escreval("Batatas selecionadas.")
+
+    outrocaso
+      preco <- (0)
+      escreval("Opção inválida.")
+  fimescolha
+
+  se (preco > 0) entao
+    escreva("Digite a quantidade: ")
+    leia(quantidade)
+    escreval(quantidade)
+
+    se (quantidade >= 1) e (quantidade <= 10) entao
+      total <- (preco * quantidade)
+      escreval("Valor total: R$", total)
+    senao
+      escreval("Quantidade inválida.")
+    fimse
+  fimse
+
+fimalgoritmo

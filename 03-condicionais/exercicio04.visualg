@@ -1,0 +1,21 @@
+algoritmo "Classificacao por Idade"
+
+var
+  idade: inteiro
+inicio
+
+  escreva("Digite sua idade: ")
+  leia(idade)
+  escreval(idade)
+
+  se (idade < 18) entao
+    escreval("Menor de idade.")
+  senao
+    se (idade < 60) entao
+      escreval("Adulto.")
+    senao
+      escreval("Idoso.")
+    fimse
+  fimse
+
+fimalgoritmo

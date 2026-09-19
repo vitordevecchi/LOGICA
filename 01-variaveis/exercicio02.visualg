@@ -1,0 +1,22 @@
+algoritmo "Salario"
+
+var
+  nome: caractere
+  idade: inteiro
+  salario: real
+inicio
+
+  escreva("Nome: ")
+  leia(nome)
+
+  escreva("Idade: ")
+  leia(idade)
+
+  escreva("Salário: R$")
+  leia(salario)
+
+  escreval("Nome: ", nome)
+  escreval("Idade: ", idade)
+  escreval("Salário: R$", salario)
+
+fimalgoritmo

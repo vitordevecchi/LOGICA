@@ -1,0 +1,20 @@
+algoritmo "Calculo de Desconto"
+
+var
+  preco, porcentagem, desconto, precofinal: real
+
+inicio
+
+  escreval("Digite o preço do produto: ")
+  leia(preco)
+
+  escreval("Digite a porcentagem de desconto: ")
+  leia(porcentagem)
+
+  desconto <- ((preco / 100) * porcentagem)
+  precofinal <- (preco - desconto)
+
+  escreval("Desconto: R$", desconto)
+  escreval("Preço final: R$", precofinal)
+
+fimalgoritmo

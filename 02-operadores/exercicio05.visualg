@@ -1,0 +1,17 @@
+algoritmo "Conversao de Segundos"
+
+var
+  segundos, minutos, segundosrestantes: inteiro
+
+inicio
+
+  escreval("Digite uma quantidade de segundos: ")
+  leia(segundos)
+
+  minutos <- (segundos \ 60)
+  segundosrestantes <- (segundos mod 60)
+
+  escreval("Minutos: ", minutos)
+  escreval("Segundos restantes: ", segundosrestantes)
+
+fimalgoritmo
