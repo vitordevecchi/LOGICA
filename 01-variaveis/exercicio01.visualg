@@ -1,0 +1,18 @@
+algoritmo "Dados pessoais"
+
+var
+  nome: caractere
+  idade: inteiro
+  altura: real
+inicio
+  escreval("Nome: ")
+  leia(nome)
+  escreval("Idade: ")
+  leia(idade)
+  escreval("Altura: ")
+  leia(altura)
+
+  escreval("Nome: ", nome)
+  escreval("Idade: ", idade)
+  escreval("Altura: ", altura)
+fimalgoritmo
