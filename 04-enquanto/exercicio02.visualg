@@ -1,27 +1,14 @@
-algoritmo "Primeiro Programa"
+algoritmo "Contagem Regressiva"
 
 var
-  N, Q, S: inteiro
-  M: real
+  N: inteiro
 inicio
-  // quantos números + soma de todos + média de todos (parar em 0)
-  N <- (1)
-  Q <- (0)
-  S <- (0)
-  
-  enquanto (N <> 0) faca
-    escreva("Número: ")
-    leia(N)
+  escreval("Digite um número: ")
+  leia(N)
+
+  enquanto (N >= 0) faca
     escreval(N)
-    se (N <> 0) entao
-      Q <- (Q + 1) // quantidade
-      S <- (S + N) // soma
-    fimse
+    N <- (N - 1)
   fimenquanto
 
-  M <- (S/Q) // Média
-
-  escreval("Quantidade: ", Q)
-  escreval("Soma: ", S)
-  escreva("Média: ", M)
 fimalgoritmo

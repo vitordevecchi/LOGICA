@@ -1,0 +1,25 @@
+algoritmo "Contar positivos e negativos"
+
+var
+  N, P, Neg: inteiro
+inicio
+  N <- (1)
+  P <- (0)
+  Neg <- (0)
+  enquanto (N <> 0) faca
+    escreva("Número: ")
+    leia(N)
+    escreval(N)
+    se (N > 0) entao
+      P <- (P + 1)
+    fimse
+
+    se (N < 0) entao
+      Neg <- (Neg + 1)
+    fimse
+  fimenquanto
+
+  escreval("Positivos: ", P)
+  escreva("Negativos: ", Neg)
+
+fimalgoritmo

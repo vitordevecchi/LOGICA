@@ -1,0 +1,17 @@
+algoritmo "Soma de números"
+
+var
+  C, S, N: inteiro
+inicio
+  C <- (1)
+  S <- (0)
+  enquanto (C <= 5) faca
+    escreva("Número: ")
+    leia(N)
+    escreval(N)
+    S <- (S + N)
+    C <- (C + 1)
+  fimenquanto
+
+  escreva("Soma dos números digitados: ", S)
+fimalgoritmo

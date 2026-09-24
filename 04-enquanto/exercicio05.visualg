@@ -1,0 +1,14 @@
+algoritmo "Ler e exibir números"
+
+var
+  C, N: inteiro
+inicio
+  C <- (1)
+  enquanto (C <= 5) faca
+    escreva("Número: ")
+    leia(N)
+    escreval(N)
+    C <- (C + 1)
+  fimenquanto
+
+fimalgoritmo

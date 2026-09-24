@@ -1,0 +1,19 @@
+algoritmo "Soma até zero"
+
+var
+  N, S: inteiro
+inicio
+  N <- (1)
+  S <- (0)
+  enquanto (N <> 0) faca
+    escreva("Digite um número: ")
+    leia(N)
+    escreval(N)
+    se (N <> 0) entao
+      S <- (S + N)
+    fimse
+  fimenquanto
+
+  escreva("Soma dos números: ", S)
+
+fimalgoritmo

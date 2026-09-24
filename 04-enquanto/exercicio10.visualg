@@ -1,0 +1,28 @@
+algoritmo "Média até zero"
+
+var
+  N, Q, S: inteiro
+  M: real
+inicio
+  // quantidade, soma e media
+  N <- (1)
+  Q <- (0)
+  S <- (0)
+  enquanto (N <> 0) faca
+    escreva("Número: ")
+    leia(N)
+    escreval(N)
+
+    se (N <> 0) entao
+      Q <- (Q + 1)
+      S <- (S + N)
+    fimse
+  fimenquanto
+  se (Q <> 0) entao
+    M <- (S/Q)
+  fimse
+  escreval("Quantidade de números digitados: ", Q)
+  escreval("Soma dos números digitados: ", S)
+  escreva("Média dos números digitados: ", M:1)
+
+fimalgoritmo

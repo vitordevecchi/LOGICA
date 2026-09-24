@@ -1,0 +1,19 @@
+algoritmo "Média de números"
+
+var
+  C, S, N: inteiro
+  M: real
+inicio
+  C <- (1)
+  S <- (0)
+  enquanto (C <= 5) faca
+    escreva("Número: ")
+    leia(N)
+    escreval(N)
+    S <- (S + N)
+    C <- (C + 1)
+  fimenquanto
+  M <- (S/5)
+  escreva("Média dos números: ", M)
+
+fimalgoritmo

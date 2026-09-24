@@ -1,0 +1,12 @@
+algoritmo "Repetir mensagem"
+
+var
+  C: inteiro
+inicio
+  C <- (1)
+  enquanto (C <= 5) faca
+    escreval("Olá!")
+    C <- (C + 1)
+  fimenquanto
+
+fimalgoritmo

@@ -1,0 +1,12 @@
+algoritmo "Números pares"
+
+var
+  C: inteiro
+inicio
+  C <- (2)
+  enquanto (C <= 10) faca
+    escreval(C)
+    C <- (C + 2)
+  fimenquanto
+
+fimalgoritmo
