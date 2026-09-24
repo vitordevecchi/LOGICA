@@ -1,0 +1,23 @@
+algoritmo "Potência"
+
+var
+  B, expo, R, M: inteiro
+inicio
+  escreva("Base: ")
+  leia(B)
+  escreval(B)
+  escreva("Expoente: ")
+  leia(expo)
+  escreval(expo)
+  M <- (0)
+  R <- (1)
+  repita 
+    R <- (R * B)
+
+    M <- (M + 1)
+  ate (M = expo)
+
+  escreva(R)
+
+
+fimalgoritmo

@@ -1,0 +1,22 @@
+algoritmo "Fatorial"
+
+var
+  N, F: inteiro
+inicio
+  escreva("Calcular o fatorial de qual número? ")
+  leia(N)
+  escreval(N)
+  
+  se (N = 0) entao
+    escreva("Fatorial: 1")
+  senao
+
+    F <- (1)
+    repita
+      F <- (F * N)
+      N <- (N - 1)
+    ate (N < 1)
+    escreva("Fatorial: ", F)
+
+  fimse
+fimalgoritmo

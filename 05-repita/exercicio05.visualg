@@ -1,0 +1,26 @@
+algoritmo "Maior número"
+
+var
+  C, N, Maior: inteiro
+  primeiro: logico
+inicio
+  primeiro <- (verdadeiro)
+  C <- (1)
+  repita 
+    escreva("Número: ")
+    leia(N)
+    escreval(N)
+    se (primeiro = verdadeiro) entao
+      Maior <- (N)
+      primeiro <- (falso)
+    fimse
+    
+    se (N > Maior) entao
+      Maior <- (N)
+    fimse
+
+    C <- (C + 1)
+  ate (C > 5)
+
+  escreva("Maior: ", Maior)
+fimalgoritmo

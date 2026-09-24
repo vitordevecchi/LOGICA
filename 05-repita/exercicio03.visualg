@@ -1,0 +1,20 @@
+algoritmo "Soma dos quadrados"
+
+var
+  S, N: inteiro
+inicio
+  escreva("Digite um número: ")
+  leia(N)
+  escreval(N)
+  S <- (0)
+
+  repita
+
+    S <- (S + N*N)
+    N <- (N - 1)
+
+  ate (N < 1)
+
+  escreva("Soma: ", S)
+
+fimalgoritmo
