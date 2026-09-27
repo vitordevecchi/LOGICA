@@ -1,0 +1,13 @@
+algoritmo "Tabuada"
+
+var
+  c1, c2: inteiro
+inicio
+
+  para c1 de 1 ate 5 faca
+    para c2 de 1 ate 10 faca
+      escreval(c1, " x ", c2, " = ", c1*c2)
+    fimpara
+  fimpara
+ 
+fimalgoritmo

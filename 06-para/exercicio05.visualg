@@ -1,0 +1,42 @@
+algoritmo "Detector de pesado"
+
+var
+  peso, maior, C: inteiro
+  nome, pesado: caractere
+inicio
+  maior <- (0)
+
+  limpatela
+  escreval("------------------------------------")
+  escreval(" D E T E C T O R D E P E S A D O")
+  escreval(" Maior peso até agora: ", maior, "KG")
+  escreval("------------------------------------")
+
+  para C de 1 ate 5 faca
+    escreva("Digite seu nome: ")
+    leia(nome)
+    escreval(nome)
+
+    escreva("Digite o peso de ", nome, ": ")
+    leia(peso)
+
+    se (peso > maior) entao
+      maior <- (peso)
+      pesado <- (nome)
+    fimse
+
+    limpatela
+    escreval("------------------------------------")
+    escreval(" D E T E C T O R D E P E S A D O")
+    escreval(" Maior peso até agora: ", maior, "KG")
+    escreval("------------------------------------")
+  fimpara
+
+  limpatela
+  escreval("------------------------------------")
+  escreval(" D E T E C T O R D E P E S A D O")
+  escreval(" Maior peso até agora: ", maior, "KG")
+  escreval("------------------------------------")
+  escreval("A pessoa mais pesada até agora foi ", pesado, " com ", maior, "kg")
+
+fimalgoritmo

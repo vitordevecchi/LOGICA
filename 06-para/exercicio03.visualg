@@ -1,0 +1,14 @@
+algoritmo "Triângulo numérico"
+
+var
+  c1, c2: inteiro
+inicio
+
+  para c1 de 1 ate 5 faca
+    para c2 de 1 ate c1 faca
+      escreva(c2, " ")
+    fimpara
+    escreval()
+ fimpara
+ 
+fimalgoritmo

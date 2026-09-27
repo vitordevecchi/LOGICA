@@ -1,0 +1,23 @@
+algoritmo "Fibonacci"
+
+var
+  f1, f2, pf, C: inteiro
+inicio
+  f1 <- 0
+  f2 <- 1
+
+  escreval(f1)
+  escreval(f2)
+
+  pf <- f1 + f2
+
+  para C de 1 ate 15 faca
+    escreval(pf)
+
+    f1 <- f2
+    f2 <- pf
+
+    pf <- f1 + f2
+  fimpara
+
+fimalgoritmo
