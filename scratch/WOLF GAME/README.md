@@ -14,3 +14,7 @@ Explore the forest, follow the story, and try to survive unexpected surprises al
 ## 🛠️ Made with
 
 - Scratch
+
+## 🔗 Play the game
+
+[Play Wolf Game on Scratch](https://scratch.mit.edu/projects/1115791413/)
