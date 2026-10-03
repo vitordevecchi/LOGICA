@@ -27,3 +27,11 @@ durante meu aprendizado e na faculdade.
 - Visualg
 - Scratch
 - Git e GitHub
+
+## 📖 Sobre
+
+Este repositório reúne minha prática de lógica de programação, desde os conceitos fundamentais até estruturas mais avançadas, utilizando Portugol como principal ferramenta de aprendizado.
+
+## 🎯 Objetivo
+
+Consolidar os fundamentos de lógica de programação e desenvolver uma base sólida para o estudo de Python e outras linguagens de programação.
