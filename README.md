@@ -20,3 +20,10 @@ durante meu aprendizado e na faculdade.
 - [ ] Funções
 - [ ] Vetores
 - [ ] Matrizes
+
+## Tecnologias e ferramentas
+
+- Portugol
+- Visualg
+- Scratch
+- Git e GitHub
