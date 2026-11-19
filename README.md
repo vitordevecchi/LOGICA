@@ -17,8 +17,8 @@ durante meu aprendizado e na faculdade.
 - [x] Condicionais
 - [x] Estruturas de repetição
 - [x] Procedimentos
-- [ ] Funções
-- [ ] Vetores
+- [x] Funções
+- [x] Vetores
 - [ ] Matrizes
 
 ## 🛠️ Tecnologias e ferramentas
