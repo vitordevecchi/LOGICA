@@ -1,0 +1,34 @@
+
+algoritmo "Maior Valor e Posicao"
+
+var
+  v: vetor[1..6] de inteiro
+  c, maior, posicao: inteiro
+  primeiro: logico
+
+inicio
+  primeiro <- verdadeiro
+
+  para c de 1 ate 6 faca
+    escreva("Digite um número: ")
+    leia(v[c])
+    escreval(v[c])
+
+    se (primeiro = verdadeiro) entao
+      maior <- v[c]
+      posicao <- c
+      primeiro <- falso
+    senao
+      se (v[c] > maior) entao
+        maior <- v[c]
+        posicao <- c
+      fimse
+    fimse
+  fimpara
+
+  limpatela
+
+  escreval("Maior valor: ", maior)
+  escreval("Posicao: ", posicao)
+
+fimalgoritmo

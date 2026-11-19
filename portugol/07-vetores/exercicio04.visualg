@@ -1,0 +1,40 @@
+algoritmo "Média da turma e nota dos alunos"
+
+var
+  nota: vetor[1..8] de real
+  nome: vetor[1..8] de caractere
+  i, NAM: inteiro
+  S, M: real
+
+inicio
+  // armazenar notas de 8 alunos
+  para i de 1 ate 8 faca
+    escreva("NOME DO ALUNO: ")
+    leia(nome[i])
+    escreval(nome[i])
+    escreva("NOTA: ")
+    leia(nota[i])
+    escreval(nota[i])
+    S <- (S + nota[i])
+    escreval("-------------------")
+  fimpara
+  // calcular média
+  limpatela
+  M <- (S / 8)
+  escreval("Média da turma: ", M:2:1)
+  // quantas notas acima da média
+  para i de 1 ate 8 faca
+    se (nota[i] > M) entao
+      NAM <- (NAM + 1)
+    fimse
+  fimpara 
+  escreval("Quantidade de notas acima da média: ", NAM)
+  // quais posicoes do vetor contem notas abaixo de 6
+  escreva("Posicoes do vetor que contem notas abaixo de 6: ")
+  para i de 1 ate 8 faca
+    se (nota[i] < 6) entao
+      escreva(i, " / ")
+    fimse
+  fimpara
+
+fimalgoritmo

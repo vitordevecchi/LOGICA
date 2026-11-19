@@ -1,0 +1,39 @@
+algoritmo "Sistema de Reserva de Cadeiras de Cinema"
+
+var
+  v: vetor[1..10] de caractere
+  i: inteiro
+  resp: caractere
+inicio
+
+  para i de 1 ate 10 faca
+    v[i] <- "L"
+  fimpara
+
+  repita
+
+    para i de 1 ate 10 faca
+      se (v[i] = "L") entao
+        escreva("[ B ", i, " ] ")
+      senao
+        escreva("[ -- ] ")
+      fimse
+    fimpara
+
+    escreval(" ")
+    escreval("Deseja reservar qual cadeira? ")
+    leia(i)
+
+    se (v[i] = "L") entao
+      v[i] <- "R"
+      escreva("Cadeira reservada! Deseja reservar outra? (S/N)")
+    senao
+      escreva("Cadeira ocupada. Deseja reservar outra? (S/N)")
+    fimse
+    leia(resp)
+    limpatela
+  ate (resp = "N")
+
+  escreva("Encerrado.")
+
+fimalgoritmo

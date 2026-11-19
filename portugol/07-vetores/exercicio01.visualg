@@ -1,0 +1,76 @@
+
+algoritmo "Sistema de Correcao de Provas"
+
+var
+  v, x: vetor[1..5] de caractere
+  nome: vetor[1..3] de caractere
+  nota: vetor[1..3] de inteiro
+  i, j, S: inteiro
+  M: real
+
+inicio
+  // Guardar gabarito oficial
+
+  escreval("----------------")
+  escreval("GABARITO OFICIAL")
+  escreval("----------------")
+
+  para i de 1 ate 5 faca
+    escreva("Questão ", i, ": ")
+    leia(v[i])
+    escreval(v[i])
+  fimpara
+
+  limpatela
+
+  // Guardar respostas dos alunos e notas correspondentes
+
+  para i de 1 ate 3 faca
+    nota[i] <- 0
+
+    escreval("ALUNO ", i)
+    escreval("---------------------")
+    escreval("Nome: ")
+    leia(nome[i])
+    escreval(nome[i])
+
+    escreval("---------------------")
+    escreval("RESPOSTAS DADAS ->")
+
+    para j de 1 ate 5 faca
+      escreva("Questão ", j, ": ")
+      leia(x[j])
+      escreval(x[j])
+
+      se (x[j] = v[j]) entao
+        nota[i] <- nota[i] + 2
+      fimse
+    fimpara
+
+    limpatela
+  fimpara
+
+  // Calcular média da turma
+
+  S <- 0
+
+  para i de 1 ate 3 faca
+    S <- S + nota[i]
+  fimpara
+
+  M <- S / 3
+
+  // Mostrar notas finais e média
+
+  escreval("-------------------")
+  escreval("    NOTAS FINAIS   ")
+  escreval("-------------------")
+
+  para i de 1 ate 3 faca
+    escreval(nome[i], ": ", nota[i])
+  fimpara
+
+  escreval("------------------")
+  escreva("Média da turma: ", M)
+
+fimalgoritmo
