@@ -1,0 +1,19 @@
+algoritmo "Dobro de um Numero"
+
+var
+  num, resultado: inteiro
+
+funcao dobro(n: inteiro): inteiro
+inicio
+  retorne n * 2
+fimfuncao
+
+inicio
+  escreva("Digite um numero: ")
+  leia(num)
+
+  resultado <- dobro(num)
+
+  escreval("O dobro é: ", resultado)
+
+fimalgoritmo

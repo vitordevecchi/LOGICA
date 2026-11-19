@@ -1,0 +1,30 @@
+algoritmo "Potencia com Funcao"
+
+var
+  base, expoente, resultado: inteiro
+
+funcao calcularPotencia(b, x: inteiro): inteiro
+var
+  i, resultado: inteiro
+inicio
+  resultado <- 1
+
+  para i de 1 ate x faca
+    resultado <- resultado * b
+  fimpara
+
+  retorne resultado
+fimfuncao
+
+inicio
+  escreva("Digite a base: ")
+  leia(base)
+
+  escreva("Digite o expoente: ")
+  leia(expoente)
+
+  resultado <- calcularPotencia(base, expoente)
+
+  escreval("Resultado: ", resultado)
+
+fimalgoritmo

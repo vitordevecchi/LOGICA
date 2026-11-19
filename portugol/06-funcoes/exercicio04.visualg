@@ -1,0 +1,33 @@
+algoritmo "Maior entre Tres Numeros"
+
+var
+  a, b, c, resultado: inteiro
+
+funcao maior(x, y, z: inteiro): inteiro
+inicio
+  se (x >= y) e (x >= z) entao
+    retorne x
+  senao
+    se (y >= x) e (y >= z) entao
+      retorne y
+    senao
+      retorne z
+    fimse
+  fimse
+fimfuncao
+
+inicio
+  escreva("Digite o primeiro numero: ")
+  leia(a)
+
+  escreva("Digite o segundo numero: ")
+  leia(b)
+
+  escreva("Digite o terceiro numero: ")
+  leia(c)
+
+  resultado <- maior(a, b, c)
+
+  escreval("Maior numero: ", resultado)
+
+fimalgoritmo

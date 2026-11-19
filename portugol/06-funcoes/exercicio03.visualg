@@ -1,0 +1,21 @@
+algoritmo "Par ou Impar com Funcao"
+
+var
+  num: inteiro
+
+funcao verificar(n: inteiro): caractere
+inicio
+  se (n mod 2 = 0) entao
+    retorne "Par"
+  senao
+    retorne "Impar"
+  fimse
+fimfuncao
+
+inicio
+  escreva("Digite um numero: ")
+  leia(num)
+
+  escreval("O numero é: ", verificar(num))
+
+fimalgoritmo
