@@ -1,0 +1,30 @@
+algoritmo "Media de Notas"
+
+var
+  n1, n2: real
+
+procedimento calcularMedia(a, b: real)
+var
+  media: real
+inicio
+  media <- (a + b) / 2
+
+  escreval("Media: ", media)
+
+  se (media >= 7) entao
+    escreval("Aprovado")
+  senao
+    escreval("Reprovado")
+  fimse
+fimprocedimento
+
+inicio
+  escreva("Digite a primeira nota: ")
+  leia(n1)
+
+  escreva("Digite a segunda nota: ")
+  leia(n2)
+
+  calcularMedia(n1, n2)
+
+fimalgoritmo

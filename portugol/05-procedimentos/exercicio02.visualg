@@ -1,0 +1,26 @@
+algoritmo "Calculadora"
+
+var
+  a, b: inteiro
+
+procedimento somar(x, y: inteiro)
+inicio
+  escreval("Soma: ", x + y)
+fimprocedimento
+
+procedimento subtrair(x, y: inteiro)
+inicio
+  escreval("Subtracao: ", x - y)
+fimprocedimento
+
+inicio
+  escreva("Digite o primeiro numero: ")
+  leia(a)
+
+  escreva("Digite o segundo numero: ")
+  leia(b)
+
+  somar(a, b)
+  subtrair(a, b)
+
+fimalgoritmo

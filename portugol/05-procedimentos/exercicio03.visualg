@@ -1,0 +1,21 @@
+algoritmo "ParouImpar"
+
+var
+  num: inteiro
+
+procedimento verificar(n: inteiro)
+inicio
+  se (n mod 2 = 0) entao
+    escreval("Numero par")
+  senao
+    escreval("Numero impar")
+  fimse
+fimprocedimento
+
+inicio
+  escreva("Digite um numero: ")
+  leia(num)
+
+  verificar(num)
+
+fimalgoritmo

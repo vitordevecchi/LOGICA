@@ -1,0 +1,24 @@
+algoritmo "Tabuada-procedimento"
+
+var
+
+  N: inteiro
+  i: inteiro
+
+procedimento tabuada(num: inteiro)
+inicio
+
+  para i de 1 ate 10 faca
+    escreval(N, " x ", i, " = ", N*i)
+  fimpara
+
+fimprocedimento
+  
+inicio
+
+  escreva("Deseja realizar a tabuada de qual número? ")
+  leia(N)
+
+  tabuada(N)
+
+fimalgoritmo
