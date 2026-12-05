@@ -1,0 +1,55 @@
+algoritmo "Matriz 4x4 - soma, produto, maior"
+
+var
+  m: vetor[1..4, 1..4] de inteiro
+  s, i, j, valor, p, maiorc3: inteiro
+  primeiro: logico
+inicio
+  // inicializar variaveis
+  s <- 0
+  p <- 1
+  primeiro <- verdadeiro
+
+  // preencher uma matriz de 4 ordem
+  para i de 1 ate 4 faca
+    para j de 1 ate 4 faca
+      escreva("Digite um valor para a matriz na posicao [", i, ",", j, "]: ")
+      leia(valor)
+      escreval(valor)
+      m[i,j] <- valor
+    fimpara
+  fimpara
+  limpatela
+
+  // exibir a matriz, calcular soma dos numeros da diagonal principal e produto dos numeros da 2 linha
+  para i de 1 ate 4 faca
+    para j de 1 ate 4 faca
+      se (i = j) entao
+        s <- (s + m[i,j])
+      fimse
+      escreva(m[i,j], "  ")
+
+      se (i = 2) entao
+      p <- (p * m[i,j])
+      fimse
+    fimpara
+    escreval()
+  fimpara
+
+  // identificar maior numero da 3 COLUNA da matriz
+  para i de 1 ate 4 faca
+    se (primeiro = verdadeiro) entao
+      maiorc3 <- m[i,3]
+      primeiro <- falso
+    senao
+      se (m[i,3] > maiorc3) entao
+        maiorc3 <- m[i,3]
+      fimse
+    fimse
+  fimpara
+
+  // exibir resultados
+  escreval("Soma dos numeros da diagonal principal: ", s)
+  escreval("Produto dos numeros da 2 linha: ", p)
+  escreva("Maior numero da coluna 3: ", maiorc3)
+fimalgoritmo

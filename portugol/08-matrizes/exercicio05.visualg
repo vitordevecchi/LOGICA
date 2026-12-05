@@ -1,0 +1,113 @@
+algoritmo "Jogo da velha"
+
+var
+  M: vetor[1..3, 1..3] de caractere
+  l, c, contador: inteiro
+  valor, jogador: caractere
+  fimjogo, jogadavalida: logico
+inicio
+  // iniciar variaveis
+  fimjogo <- falso
+  jogador <- "X"
+  jogadavalida <- falso
+
+  M[1,1] <- "1"
+  M[1,2] <- "2"
+  M[1,3] <- "3"
+  M[2,1] <- "4"
+  M[2,2] <- "5"
+  M[2,3] <- "6"
+  M[3,1] <- "7"
+  M[3,2] <- "8"
+  M[3,3] <- "9"
+
+
+  // mostrar jogo da velha
+  repita
+
+    para l de 1 ate 3 faca
+      para c de 1 ate 3 faca
+        escreva(M[l,c], "  ")
+      fimpara
+      escreval()
+    fimpara
+
+    // fazer jogada
+    repita
+      escreval("Deseja jogar [", jogador, "] em qual posicao? ")
+      leia(valor)
+    
+      jogadavalida <- falso
+      para l de 1 ate 3 faca
+        para c de 1 ate 3 faca
+          se (m[l,c] = valor) entao
+            se (m[l,c] = "X") ou (m[l,c] = "O") entao
+              jogadavalida <- falso
+            senao
+              jogadavalida <- verdadeiro
+              m[l,c] <- jogador
+            fimse
+          fimse
+        fimpara
+      fimpara
+
+      se (jogadavalida = falso) entao
+        escreval("Jogada inválida!")
+      fimse
+    ate (jogadavalida = verdadeiro)
+    limpatela
+
+    // verificar condicao (linhas, colunas, diagonais e empate)
+    // linhas
+    para l de 1 ate 3 faca
+      se (m[l,1] = jogador) e (m[l,2] = jogador) e (m[l,3] = jogador) entao
+        fimjogo <- verdadeiro
+      fimse
+    fimpara
+
+    // colunas
+    para c de 1 ate 3 faca
+      se (m[1,c] = jogador) e (m[2,c] = jogador) e (m[3,c] = jogador) entao
+        fimjogo <- verdadeiro
+      fimse
+    fimpara
+
+    // diagonais
+    se (m[1,1] = jogador) e (m[2,2] = jogador) e (m[3,3] = jogador) entao
+      fimjogo <- verdadeiro
+    fimse
+    se (m[1,3] = jogador) e (m[2,2] = jogador) e (m[3,1] = jogador) entao
+      fimjogo <- verdadeiro
+    fimse
+
+    // empate
+    contador <- 0
+    para l de 1 ate 3 faca
+      para c de 1 ate 3 faca
+        se (m[l,c] = "X") ou (m[l,c] = "O") entao
+          contador <- (contador + 1)
+        fimse
+      fimpara
+    fimpara
+
+    se (contador = 9) e (fimjogo = falso) entao
+      fimjogo <- verdadeiro
+    fimse
+
+
+    // trocar jogador
+    se (fimjogo = falso) entao
+      se (jogador = "X") entao
+        jogador <- "O"
+      senao
+        jogador <- "X"
+      fimse
+    fimse
+
+  ate (fimjogo = verdadeiro)
+
+
+  escreva("Jogo finalizado!")
+
+
+fimalgoritmo

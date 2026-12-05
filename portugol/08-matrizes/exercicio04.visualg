@@ -1,0 +1,90 @@
+algoritmo "Matriz 4x4 - Menu de operações e diagonais"
+
+var
+  m: vetor[1..4, 1..4] de inteiro
+  l, c, valor, resp: inteiro
+inicio
+
+  // receba os valores da matriz e armazene
+  para l de 1 ate 4 faca
+    para c de 1 ate 4 faca
+      escreva("Digite um valor para a matriz na posicao [", l, ",", c, "]: ")
+      leia(valor)
+      escreval(valor)
+      m[l,c] <- valor
+    fimpara
+  fimpara
+  limpatela
+
+  // menu de opcoes
+  repita
+    escreval("MENU DE OPCOES ")
+    escreval("========================")
+    escreval("[1] Mostrar matriz")
+    escreval("[2] Diagonal principal")
+    escreval("[3] Diagonal superior")
+    escreval("[4] Diagonal inferior")
+    escreval("[5] Sair")
+    escreval("==== OPCAO: ")
+    leia(resp)
+
+    limpatela
+
+    // opcao 1 (exibir matriz completa)
+    se (resp = 1) entao
+      para l de 1 ate 4 faca
+        para c de 1 ate 4 faca
+          escreva(m[l,c], "  ")
+        fimpara
+        escreval()
+      fimpara
+    fimse
+
+    // opcao 2 (diagonal principal)
+    se (resp = 2) entao
+      para l de 1 ate 4 faca
+        para c de 1 ate 4 faca
+          se (l=c) entao
+            escreva(m[l,c], "  ")
+          senao
+            escreva("   ")
+          fimse
+        fimpara
+        escreval()
+      fimpara
+    fimse
+
+    // opcao 3 (diagonal superior)
+    se (resp = 3) entao
+      para l de 1 ate 4 faca
+        para c de 1 ate 4 faca
+          se (c > l) entao
+            escreva(m[l,c], "  ")
+          senao
+            escreva("   ")
+          fimse
+        fimpara
+        escreval()
+      fimpara
+    fimse
+
+    // opcao 4 (diagonal inferior)
+    se (resp = 4) entao
+      para l de 1 ate 4 faca
+        para c de 1 ate 4 faca
+          se(l > c) entao
+            escreva(m[l,c], "  ")
+          senao
+            escreva("   ")
+          fimse
+        fimpara
+        escreval()
+      fimpara
+    fimse
+
+  ate (resp = 5)
+
+
+  escreval("Encerrando...")
+
+fimalgoritmo

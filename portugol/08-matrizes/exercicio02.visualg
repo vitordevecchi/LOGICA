@@ -1,0 +1,34 @@
+algoritmo "Diagonal e Produto"
+
+var
+  m: vetor[1..4, 1..4] de inteiro
+  l, c, valor, s, p: inteiro
+
+inicio
+  p <- 1
+  s <- 0
+  para l de 1 ate 4 faca
+    para c de 1 ate 4 faca
+      escreva("Digite um valor: ")
+      leia(valor)
+      escreval(valor)
+      m[l,c] <- valor
+    fimpara
+  fimpara
+
+  para l de 1 ate 4 faca
+    para c de 1 ate 4 faca
+      se (l = c) entao
+        s <- s + m[l,c]
+      fimse
+
+      se (l = 2) entao
+        p <- p * m[l,c]
+      fimse
+    fimpara
+  fimpara
+  escreval()
+  escreval("Soma da diagonal: ", s)
+  escreva("Produto da segunda linha: ", p)
+
+fimalgoritmo
