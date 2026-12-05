@@ -19,7 +19,7 @@ durante meu aprendizado e na faculdade.
 - [x] Procedimentos
 - [x] Funções
 - [x] Vetores
-- [ ] Matrizes
+- [x] Matrizes
 
 ## 🛠️ Tecnologias e ferramentas
 
